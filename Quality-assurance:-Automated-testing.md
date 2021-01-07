@@ -9,30 +9,32 @@
 > ![Badge](https://img.shields.io/static/v1?label=Status&message=done&color=green&style=for-the-badge&logo=status)
 
 
-### End To End Testing
-<p align="justify">“Software Test Automation” through the tool Cypress.io with cucumber/gherkin-syntax</p>
+### End To End Testing :small_red_triangle:
+<p align="justify">Cypress Integration Cucumber/Gherkin</p>
 
-### [To Do List](#to-do-list) :checkered_flag:
+### To Do List :checkered_flag:
 
-- :trophy: [X]  I wrote the testing scenarios from module "My Info" using Cypress.io integration with cucumber/gherkin-syntax”
+- :trophy: [X]  I wrote the testing scenarios from module **"My Info"**.
 
 > Status do Projeto: Done  :heavy_check_mark:
 
 ### How to run the application: :dash:
-1. Clone the project from (https://github.com/karinecord/orangehrm) to a local repository
-2. Install the application by docker image for access the link click on (https://github.com/orangehrm/orangehrm/wiki/How-to-Install-via-Docker-image)
+1. Clone the project from (https://github.com/karinecord/orangehrm) to a local repository;
+2. Install the application by docker image for access the link click on (https://github.com/orangehrm/orangehrm/wiki/How-to-Install-via-Docker-image).
 
 ### How to run the tests: :dash:
 3. It will be necessary install NodeJS and VSCode as an IDE for Javascript;
-4. Open VSCode with project and use its terminal for type the code npm i cypress;
-5. Execute the command cypress: npm run cypress:open and it will open a dashboard displaying all testing of project.
+4. Open VSCode with project and use its terminal for type the code:
+> npm i cypress :warning:
+5. Execute the command below and it will open a dashboard displaying all testing of project.
+> cypress: npm run cypress:open :warning:
 
-## Test Strategy :books:
+## Test strategy used :books:
 
-- [Mind Map - Module My Info](https://miro.com/app/board/o9J_ldNK3GE=/)
+> [Mind Map - Module My Info](https://miro.com/app/board/o9J_ldNK3GE=/) :heavy_check_mark:
 
-### Risk identification
-It was identificated a issue during Automated end-to-end testing for see it click on the link [issues](https://github.com/karinecord/cypress-regression-test, https://github.com/cypress-io/cypress/issues/9031#issuecomment-719497063)
+## Risk identification during tests :warning:
+It was identificated a issue during automated end-to-end testing for see it click on the link [issues](https://github.com/karinecord/cypress-regression-test, https://github.com/cypress-io/cypress/issues/9031#issuecomment-719497063)  :heavy_check_mark:
 
-## QA Tester/Contribuinte
+## QA Tester/Contribuinte <img src="https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=512" width=25>
 [<img src="https://avatars1.githubusercontent.com/u/15333795?s=400&u=d5aa3539212bf1b73ea053efbcbb4994bb9284db&v=4" width=115 > <br> <sub> Karine Cordeiro Ribeiro </sub>](https://github.com/karinecord)
