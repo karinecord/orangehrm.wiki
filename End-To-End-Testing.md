@@ -26,31 +26,31 @@ These steps are necessary because my tests was made to run as user type ESS. You
  2.  **After installed, access the application OragemHRM as type user "Admin";**
         > Now, add an employee, a job, a qualification, a location and a structure follow the passes below:
         ##### Access PIM → Employee List → Add – Fill in the fields below:
-               _Full name, enable the field(create login details 
-               _User name, 
-               _Password, 
-               _Confirm password)
+               _Full name_ → enable the field(create login details 
+               _User name_ 
+               _Password_ 
+               _Confirm password_
 
         ##### Access Admin → Job – Fill in the information below:
-                _Job Title:_ Software Engineer,
-                _Job Grades: Grade 1, 
-                _Employement Status: Full-Time Contract, 
-                _Job Categories: Professionals         
+                _Job Title_ → Software Engineer,
+                _Job Grades_ → Grade 1, 
+                _Employement Status_ → Full-Time Contract, 
+                _Job Categories_ → Professionals         
  
      
         ##### Access Admin → Qualifications – Fill in the information below:
-            _Skills: Content Creation, 
-            _Education: Bacharelor's Degree,
-            _Licenses: Certified Digital Marketing Professional (CDMP),
-            _Languages: English, Memberships: ACCA
+            _Skills_ → Content Creation, 
+            _Education_ → Bacharelor's Degree,
+            _Licenses_ → Certified Digital Marketing Professional (CDMP),
+            _Languages_ → English, Memberships: ACCA
       
        ##### Access Admin → Organization – Fill in the information below:
        #####  - *Add Location*:
-            _Name: Canadian Regional HQ, 
-            _Country: Canada, 
-            _State/Province: Ottawa, 
-            _Zip/Postal Code: 411, 
-            _Phone: 1-876-267-6999
+            _Name_: Canadian Regional HQ, 
+            _Country_ → Canada, 
+            _State/Province_ → Ottawa, 
+            _Zip/Postal Code_ → 411, 
+            _Phone_ → 1-876-267-6999
        #####  - *Add Structure*:
               + Administration
               + Engineering (Development, Quality Assurance,TechOps)
@@ -62,27 +62,27 @@ These steps are necessary because my tests was made to run as user type ESS. You
   > ##### 1. Click on your employee;
   > ##### 2. Go to sidenav(Job and Salary) and fill in informations of according 
   > ##### - *For Job*:
-      _Job Title: "Software Engineer",
-      _Employment Status: "Full-Time Probation"
-      _Job Category: "Professionals",
-      _Joined Date: 2021-01-12
-      _Sub Unit: Development
-      _Location: Canadian Regional HQ
+      _Job Title_ → "Software Engineer",
+      _Employment Status_ → "Full-Time Probation"
+      _Job Category_ → "Professionals",
+      _Joined Date_ → 2021-01-12
+      _Sub Unit_ → Development
+      _Location_ → Canadian Regional HQ
    
      Employment Contract
-       _Start Date: 2021-01-12
-       _End Date: 2022-01-31
+       _Start Date_ → 2021-01-12
+       _End Date_ → 2022-01-31
  > ##### - *For Salary*:
      Edit Salary Component
-      _Pay Grade: Grade 1,
-      _Salary Component: Annual Basic Payment,
-      _Pay Frequency: Monthly,
-      _Currency: Canadian Dollar,
-      _Amount: 20000,
-      _Add Direct Deposit Details: Mark the check,
-      _Account Number: 123,
-      _Account Type: Savings,
-      _Routing Number: 12
+      _Pay Grade_ → Grade 1,
+      _Salary Component_ → Annual Basic Payment,
+      _Pay Frequency_ → Monthly,
+      _Currency_ → Canadian Dollar,
+      _Amount_ → 20000,
+      _Add Direct Deposit Details_ → Mark the check,
+      _Account Number_ → 123,
+      _Account Type_ → Savings,
+      _Routing Number_ → 12
  and save;
 
  4. **Go to the project "E2E-TESTS" and find to folder: Integration → common → login.js**
