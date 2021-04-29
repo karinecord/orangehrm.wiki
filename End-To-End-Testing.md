@@ -92,12 +92,12 @@ These steps are necessary because my tests was made to run as user type ESS. You
 
 ## How to run the tests:
  
-1. It will be necessary install NodeJS and VSCode as an IDE for Javascript;
-2. Open VSCode with project and use its terminal for type the code:
-> npm i cypress 
+1. It will be necessary install NodeJS(version 10.15.1) and VSCode as an IDE for Javascript;
+2. Open VSCode with project("e2e-tests") and use its terminal for type the code:
+> npm install 
 3. Execute the command below and it will open a dashboard displaying all testing of project.
-> cypress: npm run cypress:open 
-
+> npm run cy:open → This command open test runner
+> npm run cy:run → This command runner all tests
 ## Test strategy used:
 
 > [Mind Map - Module My Info](https://miro.com/app/board/o9J_ldNK3GE=/)
