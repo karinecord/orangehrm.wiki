@@ -7,7 +7,6 @@
 > ![Badge](https://img.shields.io/static/v1?label=Type-of-Testing&message=UI&color=green&style=for-the-badge&logo=e2e)
 > ![Badge](https://img.shields.io/static/v1?label=Testing-technique&message=End-To-End&color=green&style=for-the-badge&logo=e2e)
 
-
 ### End To End Testing 
 <p align="justify">Cypress Integration Cucumber/Gherkin</p>
 
@@ -26,64 +25,67 @@ These steps are necessary because my tests was made to run as user type ESS. You
  2.  **After installed, access the application OragemHRM as type user "Admin";**
         > Now, add an employee, a job, a qualification, a location and a structure follow the passes below:
         ##### Access PIM → Employee List → Add – Fill in the fields below:
-               _Full name_ → enable the field(create login details 
-               _User name_ 
-               _Password_ 
-               _Confirm password_
+        * Full name: enable the field(create login details) 
+        * User name
+        * Password 
+        * Confirm password 
 
         ##### Access Admin → Job – Fill in the information below:
-                _Job Title_ → Software Engineer,
-                _Job Grades_ → Grade 1, 
-                _Employement Status_ → Full-Time Contract, 
-                _Job Categories_ → Professionals         
- 
-     
+        * **Job Title:** Software Engineer,
+        * **Job Grades:** Grade 1, 
+        * **Employement Status:** Full-Time Contract, 
+        * **Job Categories:** Professionals
+
         ##### Access Admin → Qualifications – Fill in the information below:
-            _Skills_ → Content Creation, 
-            _Education_ → Bacharelor's Degree,
-            _Licenses_ → Certified Digital Marketing Professional (CDMP),
-            _Languages_ → English, Memberships: ACCA
-      
-       ##### Access Admin → Organization – Fill in the information below:
-       #####  - *Add Location*:
-            _Name_: Canadian Regional HQ, 
-            _Country_ → Canada, 
-            _State/Province_ → Ottawa, 
-            _Zip/Postal Code_ → 411, 
-            _Phone_ → 1-876-267-6999
-       #####  - *Add Structure*:
-              + Administration
-              + Engineering (Development, Quality Assurance,TechOps)
-              + Sales & Marketing(Sales, Marketing)
-              + Client Services (Technical Support )
-              + Finance 
-              + Human Resources
- 3. **Go to PMI → Employee List and find your employee;**
-  > ##### 1. Click on your employee;
-  > ##### 2. Go to sidenav(Job and Salary) and fill in informations of according 
-  > ##### - *For Job*:
-      _Job Title_ → "Software Engineer",
-      _Employment Status_ → "Full-Time Probation"
-      _Job Category_ → "Professionals",
-      _Joined Date_ → 2021-01-12
-      _Sub Unit_ → Development
-      _Location_ → Canadian Regional HQ
-   
-     Employment Contract
-       _Start Date_ → 2021-01-12
-       _End Date_ → 2022-01-31
- > ##### - *For Salary*:
-     Edit Salary Component
-      _Pay Grade_ → Grade 1,
-      _Salary Component_ → Annual Basic Payment,
-      _Pay Frequency_ → Monthly,
-      _Currency_ → Canadian Dollar,
-      _Amount_ → 20000,
-      _Add Direct Deposit Details_ → Mark the check,
-      _Account Number_ → 123,
-      _Account Type_ → Savings,
-      _Routing Number_ → 12
- and save;
+        * **Skills:** Content Creation, 
+        * **Education:** Bacharelor's Degree,
+        * **Licenses:** Certified Digital Marketing Professional (CDMP),
+        * **Languages:** English, 
+        * **Memberships:** ACCA
+
+        ##### Access Admin → Organization – Fill in the information below:
+        #####  - *Add Location*:
+        * **Name:** Canadian Regional HQ, 
+        * **Country:** Canada, 
+        * **State/Province:** Ottawa, 
+        * **Zip/Postal Code:** 411, 
+        * **Phone:** 1-876-267-6999
+
+        ##### - *Add Structure*:
+        * Administration
+        * Engineering (Development, Quality Assurance,TechOps)
+        * Sales & Marketing(Sales, Marketing)
+        * Client Services (Technical Support )
+        * Finance 
+        * Human Resources
+
+ 3.  **Go to PMI → Employee List and find your employee;**
+        ##### Click on your employee;
+        ##### Go to sidenav(Job and Salary) and fill in informations of according 
+        ##### - *For Job*:
+        * **Job Title:** "Software Engineer",
+        * **Employment Status:** "Full-Time Probation"
+        * **Job Category:** "Professionals",
+        * **Joined Date:** 2021-01-12
+        * **Sub Unit:** Development
+        * **Location:** Canadian Regional HQ
+
+        Employment Contract
+        * **Start Date:** 2021-01-12
+        * **End Date:** 2022-01-31
+
+        ##### - For Salary*:
+        * Edit Salary Component
+        * **Pay Grade:** Grade 1,
+        * **Salary Component:** Annual Basic Payment,
+        * **Pay Frequency:** Monthly,
+        * **Currency:** Canadian Dollar,
+        * **Amount:** 20000,
+        * **Add Direct Deposit Details:** Mark the check,
+        * **Account Number:** 123,
+        * **Account Type:** Savings,
+        * **Routing Number:** 12
+        * Save it
 
  4. **Go to the project "E2E-TESTS" and find to folder: Integration → common → login.js**
   > ##### - Edit the user and password using it informations that you created for employee as Admin and put in the function:
@@ -104,7 +106,3 @@ These steps are necessary because my tests was made to run as user type ESS. You
 
 ## Risk identification during tests:
 It was identificated a issue during automated end-to-end testing for see it click on the link [issues](https://github.com/karinecord/cypress-regression-test, https://github.com/cypress-io/cypress/issues/9031#issuecomment-719497063)  
-
-
-
-
