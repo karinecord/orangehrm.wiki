@@ -25,10 +25,10 @@ These steps are necessary because my tests was made to run as user type ESS. You
  2.  **After installed, access the application OragemHRM as type user "Admin";**
         > Now, add an employee, a job, a qualification, a location and a structure follow the passes below:
         ##### Access PIM → Employee List → Add – Fill in the fields below:
-        * Full name: enable the field(create login details) 
-        * User name
-        * Password 
-        * Confirm password 
+        * **Full name:** enable the field(create login details) 
+        * **User name**
+        * **Password** 
+        * **Confirm password** 
 
         ##### Access Admin → Job – Fill in the information below:
         * **Job Title:** Software Engineer,
