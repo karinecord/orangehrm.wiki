@@ -33,7 +33,9 @@ These steps are necessary because my tests was made to run as user type ESS. You
 
         ##### Access Admin → Job – Fill in the information below:
         * **Job Title:** Software Engineer,
-        * **Job Grades:** Grade 1, 
+        * **Pay Grades:** Grade 1, 
+        After that, click on "Pay Grades" and Add "Currency"
+        * **Currency:** CAD - Canadian Dollar,
         * **Employement Status:** Full-Time Contract, 
         * **Job Categories:** Professionals
 
@@ -62,7 +64,7 @@ These steps are necessary because my tests was made to run as user type ESS. You
 
  3.  **Go to PMI → Employee List and find your employee;**
         ##### Click on your employee;
-        ##### Go to sidenav(Job and Salary) and fill in informations of according 
+        ##### Go to sidenav(Job and Salary) and edit in informations of according 
         ##### - *For Job*:
         * **Job Title:** "Software Engineer",
         * **Employment Status:** "Full-Time Probation"
@@ -76,16 +78,17 @@ These steps are necessary because my tests was made to run as user type ESS. You
         * **End Date:** 2022-01-31
 
         ##### - For Salary*:
-        * Edit Salary Component
+        * Add Assigned Salary Components
         * **Pay Grade:** Grade 1,
         * **Salary Component:** Annual Basic Payment,
         * **Pay Frequency:** Monthly,
         * **Currency:** Canadian Dollar,
-        * **Amount:** 20000,
+        * **Amount:** 30000,
         * **Add Direct Deposit Details:** Mark the check,
         * **Account Number:** 123,
         * **Account Type:** Savings,
         * **Routing Number:** 12
+        * **Amount:** 3000.00
         * Save it
 
  4. **Go to the project "E2E-TESTS" and find to folder: Integration → common → login.js**
