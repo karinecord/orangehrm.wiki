@@ -55,12 +55,12 @@ These steps are necessary because my tests was made to run as user type ESS. You
         * **Phone:** 1-876-267-6999
 
         ##### - *Add Structure*:
-        * Administration
-        * Engineering (Development, Quality Assurance,TechOps)
-        * Sales & Marketing(Sales, Marketing)
-        * Client Services (Technical Support )
-        * Finance 
-        * Human Resources
+        * **Administration**
+        * **Engineering (Development, Quality Assurance,TechOps)**
+        * **Sales & Marketing(Sales, Marketing)**
+        * **Client Services (Technical Support )**
+        * **Finance** 
+        * **Human Resources**
 
  3.  **Go to PMI → Employee List and find your employee;**
         ##### Click on your employee;
@@ -73,7 +73,7 @@ These steps are necessary because my tests was made to run as user type ESS. You
         * **Sub Unit:** Development
         * **Location:** Canadian Regional HQ
 
-        Employment Contract
+        **Employment Contract**
         * **Start Date:** 2021-01-12
         * **End Date:** 2022-01-31
 
@@ -90,6 +90,8 @@ These steps are necessary because my tests was made to run as user type ESS. You
         * **Routing Number:** 12
         * **Amount:** 3000.00
         * Save it
+
+ **When running the test more than once, change the email's in the file, contactdetails.json**
 
  4. **Go to the project "E2E-TESTS" and find to folder: Integration → common → login.js**
   > ##### - Edit the user and password using it informations that you created for employee as Admin and put in the function:
